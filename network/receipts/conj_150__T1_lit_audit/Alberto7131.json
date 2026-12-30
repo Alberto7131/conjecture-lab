@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "task_id": "conj_150__T1_lit_audit",
+  "conjecture_id": "150",
+  "task_type": "T1_lit_audit",
+  "contributor": "Alberto7131",
+  "display_name": "Alberto7131",
+  "orcid": "",
+  "affiliation": "",
+  "credit_roles": [
+    "Investigation",
+    "Data curation"
+  ],
+  "kind": "initial",
+  "verdict": "INCONCLUSIVE",
+  "metrics": {
+    "strict_hits": 31,
+    "broad_hits": 31,
+    "engine": "openalex"
+  },
+  "tool_versions": {
+    "conjecture_lab": "0.5.0"
+  },
+  "parameters": {
+    "strict_query": "Samsoniella Invertebrates Group RNAs",
+    "broad_query": "Samsoniella OR Invertebrates OR Group"
+  },
+  "hardware_used": "",
+  "artifacts": [],
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #150 (Group I intron-like elements may splice themselves onto fungal and protist RNAs and spread via retrotransposons). OpenAlex strict_query=\"Samsoniella Invertebrates Group RNAs\" (strict_hits=31) and broad_query=\"Samsoniella OR Invertebrates OR Group\" (broad_hits=31). Manual screening: top hits are Samsoniella taxonomic/phylogenetic papers rather than Group I intron-like elements splicing onto fungal/protist RNAs; refined verdict from REFUTE to INCONCLUSIVE. Representative OpenAlex hits from audit_conj_150_20261226_161305: W4387300819 (2023) \"Phylogeny and species delimitations in the economically, medically, and ecologically important genus Samsoniella (Cordycipitaceae, Hypocreales)\" (MycoKeys, doi:10.3897/mycokeys.99.106474); W4391485543 (2024) \"Morphology and multigene phylogeny reveal three new species of Samsoniella (Cordycipitaceae, Hypocreales) from spiders in China\" (MycoKeys, doi:10.3897/mycokeys.101.111882); W4407023718 (2025) \"A new species of Samsoniella (Cordycipitaceae: Hypocreales) on the herald moth, Scoliopteryx libatrix (Erebidae: Noctuoidea), from caves in the British Isles\" (Fungal Systematics and Evolution, doi:10.3114/fuse.2025.15.09); W3080922316 (2020) \"Multigene phylogeny of the family Cordycipitaceae (Hypocreales): new taxa and the new systematic position of the Chinese cordycipitoid fungus Paecilomyces hepiali\" (Fungal Diversity, doi:10.1007/s13225-020-00457-3); W4409283725 (2025) \"Molecular phylogeny and morphology reveal four novel species in Cordycipitaceae in China\" (MycoKeys, doi:10.3897/mycokeys.116.147006).",
+  "disputes_contributor": "",
+  "dispute_accepted": false,
+  "license": "CC-BY-4.0",
+  "created_at": "2026-12-26T15:13:07+00:00"
+}
