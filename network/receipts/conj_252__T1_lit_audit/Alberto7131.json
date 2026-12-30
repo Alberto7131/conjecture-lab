@@ -21,10 +21,13 @@
   "tool_versions": {
     "conjecture_lab": "0.5.0"
   },
-  "parameters": {},
+  "parameters": {
+    "strict_query": "Jaculus PD-1 independently checkpoint",
+    "broad_query": "Jaculus OR PD-1 OR independently"
+  },
   "hardware_used": "",
   "artifacts": [],
-  "notes": "Auto-run gate G1 (WARN): [openalex] 严格检索命中 3 篇高度相关文献，需人工核查是否已被先发报道。",
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #252 (Some pangolins and jerboas may have independently lost the widely conserved immune checkpoint receptor PD-1). OpenAlex strict_query=\"Jaculus PD-1 independently checkpoint\" (strict_hits=3) and broad_query=\"Jaculus OR PD-1 OR independently\" (broad_hits=3). Manual screening: all 3 hits (raptor diet, semi-aquatic mammals, and desert rodent adaptation) are unrelated to independent PD-1 loss in pangolins and jerboas. Representative OpenAlex hits from audit_conj_252_20261226_161846: W4412569497 (2025) \"Diet of nocturnal raptors in El Goléa (Northern Sahara, Algeria)\" (Unknown venue, doi:10.21175/rad.abstr.book.2025.11.1); W7201865455 (2026) \"Comparative genomics reveals candidate genomic signatures of multi-lineage convergent adaptation in semi-aquatic mammals\" (BMC Genomics, doi:10.1186/s12864-026-13264-y); W4315701767 (2023) \"Similar adaptative mechanism but divergent demographic history of four sympatric desert rodents in Eurasian inland\" (Communications Biology, doi:10.1038/s42003-023-04415-y).",
   "disputes_contributor": "",
   "dispute_accepted": false,
   "license": "CC-BY-4.0",
