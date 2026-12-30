@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "task_id": "conj_68__T1_lit_audit",
+  "conjecture_id": "68",
+  "task_type": "T1_lit_audit",
+  "contributor": "Alberto7131",
+  "display_name": "Alberto7131",
+  "orcid": "",
+  "affiliation": "",
+  "credit_roles": [
+    "Investigation",
+    "Data curation"
+  ],
+  "kind": "initial",
+  "verdict": "INCONCLUSIVE",
+  "metrics": {
+    "strict_hits": 22,
+    "broad_hits": 22,
+    "engine": "openalex"
+  },
+  "tool_versions": {
+    "conjecture_lab": "0.5.0"
+  },
+  "parameters": {
+    "strict_query": "Polynucleobacter Freshwater T4-like ribosomal",
+    "broad_query": "Polynucleobacter OR Freshwater OR T4-like"
+  },
+  "hardware_used": "",
+  "artifacts": [],
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #68 (Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes). OpenAlex strict_query=\"Polynucleobacter Freshwater T4-like ribosomal\" (strict_hits=22) and broad_query=\"Polynucleobacter OR Freshwater OR T4-like\" (broad_hits=22). Manual screening: top hits are general freshwater metagenomics, metaHi-C, and ecotoxicology studies rather than T4-like phages supplying 16S rRNA to host ribosomes; refined verdict from REFUTE to INCONCLUSIVE. Representative OpenAlex hits from audit_conj_68_20261226_161733: W7130579039 (2026) \"Eco-evolutionary dynamics of active virus-host interactions in a freshwater lake revealed through metaHi-C\" (Nature Communications, doi:10.1038/s41467-026-79680-6); W2345132669 (2016) \"A comprehensive method for amplicon-based and metagenomic characterization of viruses, bacteria, and eukaryotes in freshwater samples\" (Microbiome, doi:10.1186/s40168-016-0166-1); W2802575690 (2018) \"Agricultural Freshwater Pond Supports Diverse and Dynamic Bacterial and Viral Populations\" (Frontiers in Microbiology, doi:10.3389/fmicb.2018.00792); W2972778851 (2019) \"Distribution patterns of bacterial communities and their potential link to variable viral lysis in temperate freshwater reservoirs\" (Aquatic Sciences, doi:10.1007/s00027-019-0669-5); W3162273529 (2021) \"Direct and indirect effects of fenoxycarb on freshwater systems dominated by Neocaridina palmata (Decapoda: Atyidae) and macrophyte Ceratophyllum demersum\" (Ecotoxicology and Environmental Safety, doi:10.1016/j.ecoenv.2021.112304).",
+  "disputes_contributor": "",
+  "dispute_accepted": false,
+  "license": "CC-BY-4.0",
+  "created_at": "2026-12-26T15:17:35+00:00"
+}
