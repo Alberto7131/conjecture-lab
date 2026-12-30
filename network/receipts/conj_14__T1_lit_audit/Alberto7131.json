@@ -21,10 +21,13 @@
   "tool_versions": {
     "conjecture_lab": "0.5.0"
   },
-  "parameters": {},
+  "parameters": {
+    "strict_query": "Jaculus Orientallactaga Unlike gamma-delta",
+    "broad_query": "Jaculus OR Orientallactaga OR Unlike"
+  },
   "hardware_used": "",
   "artifacts": [],
-  "notes": "Auto-run gate G1 (PASS): [openalex] 严格检索命中 0 篇文献，新颖度信号强（宽泛命中 15 篇）。",
+  "notes": "Auto-run gate G1 (verdict=SUPPORT) for Conjecture #14 (Unlike other mammals, some jerboas may lack gamma-delta T cells through loss of their receptor genes). OpenAlex strict_query=\"Jaculus Orientallactaga Unlike gamma-delta\" (strict_hits=0) and broad_query=\"Jaculus OR Orientallactaga OR Unlike\" (broad_hits=15). Manual screening: strict_query covers core taxa (Jaculus, Orientallactaga) and gamma-delta, though 'Unlike' is narrow; none of the 15 broad hits address gamma-delta T-cell receptor loss in jerboas, supporting novelty. Representative OpenAlex hits from audit_conj_14_20261226_161825: W7126424483 (2026) \"Metabolic Adaptation and Pulmonary ceRNA Network Plasticity in Orientallactaga sibirica During Water Deprivation Stress\" (International Journal of Molecular Sciences, doi:10.3390/ijms27031458); W7154998717 (2026) \"Occurrence Download\" (Global Biodiversity Information Facility, doi:10.15468/dl.2nr5qp); W4414371269 (2025) \"Multiomic Analyses Reveal the Molecular Mechanisms of Arid Adaptation in a Desert Rodent Species\" (Molecular Biology and Evolution, doi:10.1093/molbev/msaf230); W3042902559 (2020) \"Whole mitochondrial genome sequence and phylogenetic relationships of Williams’s jerboa (Scarturus williamsi) from Turkey\" (PeerJ, doi:10.7717/peerj.9569); W4315701767 (2023) \"Similar adaptative mechanism but divergent demographic history of four sympatric desert rodents in Eurasian inland\" (Communications Biology, doi:10.1038/s42003-023-04415-y).",
   "disputes_contributor": "",
   "dispute_accepted": false,
   "license": "CC-BY-4.0",
