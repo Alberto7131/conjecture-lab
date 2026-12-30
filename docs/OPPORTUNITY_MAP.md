@@ -26,10 +26,10 @@
 | **91.2** | #252 | `animals-and-humans` | 29 | 19/15 | 28% | ★ | [Some pangolins and jerboas may have independently lost the widely conserved immune checkpoint receptor PD-1](https://conjectures.claude.com/genome-gazing/252) |
 | **91.2** | #219 | `cellular-complexity` | 17 | 15/17 | 28% | ★ | [The nitroplast, a nitrogen-fixing organelle, may import an algal methyltransferase to modify its ribosomal RNA](https://conjectures.claude.com/genome-gazing/219) |
 | **91.2** | #14 | `animals-and-humans` | 6 | 41/14 | 28% | ★ | [Unlike other mammals, some jerboas may lack gamma-delta T cells through loss of their receptor genes](https://conjectures.claude.com/genome-gazing/14) |
-| **90.6** | #52 | `genome-rearrangement` | 40 | 40/12 | 24% | ★ | [Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac transposon](https://conjectures.claude.com/genome-gazing/52) |
-| **90.6** | #202 | `splicing` | 39 | 31/0 | 24% | ★ | [Some inserts in phage tRNA transcripts may be excised by a protein rather than a ribozyme](https://conjectures.claude.com/genome-gazing/202) |
-| **90.6** | #2 | `splicing` | 26 | 121/0 | 24% | ★ | [Frameshifted chloroplast genes in some *Cladophora* algae may yield in-frame mRNAs that lack the inserted nucleotides](https://conjectures.claude.com/genome-gazing/2) |
-| **90.6** | #98 | `gene-editors` | 20 | 329/2 | 24% | ★ | [Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA](https://conjectures.claude.com/genome-gazing/98) |
+| **90.6** | #52 | `genome-rearrangement` | 39 | 40/12 | 24% | ★ | [Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac transposon](https://conjectures.claude.com/genome-gazing/52) |
+| **90.6** | #202 | `splicing` | 33 | 31/0 | 24% | ★ | [Some inserts in phage tRNA transcripts may be excised by a protein rather than a ribozyme](https://conjectures.claude.com/genome-gazing/202) |
+| **90.6** | #2 | `splicing` | 23 | 121/0 | 24% | ★ | [Frameshifted chloroplast genes in some *Cladophora* algae may yield in-frame mRNAs that lack the inserted nucleotides](https://conjectures.claude.com/genome-gazing/2) |
+| **90.6** | #98 | `gene-editors` | 19 | 329/2 | 24% | ★ | [Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA](https://conjectures.claude.com/genome-gazing/98) |
 | **90.6** | #150 | `splicing` | 14 | 54/138 | 24% | ★ | [Group I intron-like elements may splice themselves onto fungal and protist RNAs and spread via retrotransposons](https://conjectures.claude.com/genome-gazing/150) |
 | **90.6** | #213 | `splicing` | 9 | 25/0 | 24% | ★ | [Hammerhead ribozymes from viruses or satellite RNAs may cleave the spliced leader of *Euglena* mRNAs](https://conjectures.claude.com/genome-gazing/213) |
 | **90.6** | #172 | `gene-editors` | 8 | 26/1 | 24% | ★ | [A permuted group II ribozyme and its partner protein may nick plasmid DNA to initiate conjugation](https://conjectures.claude.com/genome-gazing/172) |
@@ -46,5 +46,5 @@
 | **82.1** | #277 | `mobile-dna` | 18 | 20/0 | 34% | - | [Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments](https://conjectures.claude.com/genome-gazing/277) |
 | **82.1** | #110 | `mobile-dna` | 16 | 25/43 | 34% | - | [Some gut Clostridia may acquire genes from other bacteria by reverse transcribing whole mRNAs](https://conjectures.claude.com/genome-gazing/110) |
 | **82.1** | #286 | `mobile-dna` | 12 | 20/11 | 34% | - | [Horizontal transfer may have repeatedly moved multi-kilobase DNA segments between families of corals and anemones](https://conjectures.claude.com/genome-gazing/286) |
-| **82.1** | #158 | `mobile-dna` | 9 | 18/4 | 34% | - | [The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages](https://conjectures.claude.com/genome-gazing/158) |
 | **82.1** | #307 | `mobile-dna` | 9 | 12/0 | 34% | - | [Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile elements](https://conjectures.claude.com/genome-gazing/307) |
+| **82.1** | #158 | `mobile-dna` | 8 | 18/4 | 34% | - | [The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages](https://conjectures.claude.com/genome-gazing/158) |
