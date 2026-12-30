@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "task_id": "conj_257__T1_lit_audit",
+  "conjecture_id": "257",
+  "task_type": "T1_lit_audit",
+  "contributor": "Alberto7131",
+  "display_name": "Alberto7131",
+  "orcid": "",
+  "affiliation": "",
+  "credit_roles": [
+    "Investigation",
+    "Data curation"
+  ],
+  "kind": "initial",
+  "verdict": "INCONCLUSIVE",
+  "metrics": {
+    "strict_hits": 203,
+    "broad_hits": 203,
+    "engine": "openalex"
+  },
+  "tool_versions": {
+    "conjecture_lab": "0.5.0"
+  },
+  "parameters": {
+    "strict_query": "Nematostella Invertebrates Many retrotransposons",
+    "broad_query": "Nematostella OR Invertebrates OR Many"
+  },
+  "hardware_used": "",
+  "artifacts": [],
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #257 (Many BEL/Pao retrotransposons may use RNA splicing to build their own reverse transcription primers). OpenAlex strict_query=\"Nematostella Invertebrates Many retrotransposons\" (strict_hits=203) and broad_query=\"Nematostella OR Invertebrates OR Many\" (broad_hits=203). Manual screening: top hits cover general Nematostella Hox/regeneration and broad metazoan retrotransposon surveys rather than BEL/Pao splicing to build reverse-transcription primers; refined verdict from REFUTE to INCONCLUSIVE. Representative OpenAlex hits from audit_conj_257_20261226_161753: W2129622728 (2007) \"Pre-Bilaterian Origins of the Hox Cluster and the Hox Code: Evidence from the Sea Anemone, Nematostella vectensis\" (PLoS ONE, doi:10.1371/journal.pone.0000153); W1971924113 (2011) \"BEL/Pao retrotransposons in metazoan genomes\" (BMC Evolutionary Biology, doi:10.1186/1471-2148-11-154); W2025079642 (2012) \"Posttraumatic regeneration involves differential expression of long terminal repeat (LTR) retrotransposons\" (Developmental Dynamics, doi:10.1002/dvdy.23844); W3183430650 (2021) \"An Ancient Clade of Penelope -Like Retroelements with Permuted Domains Is Present in the Green Lineage and Protists, and Dominates Many Invertebrate Genomes\" (Molecular Biology and Evolution, doi:10.1093/molbev/msab225); W2560134567 (2017) \"Diversity and distribution of mobile genetic elements in marine invertebrates genomes\" (Vavilov Journal of Genetics and Breeding, doi:10.18699/vj16.16-o).",
+  "disputes_contributor": "",
+  "dispute_accepted": false,
+  "license": "CC-BY-4.0",
+  "created_at": "2026-12-26T15:17:55+00:00"
+}
