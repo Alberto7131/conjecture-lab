@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "task_id": "conj_258__T1_lit_audit",
+  "conjecture_id": "258",
+  "task_type": "T1_lit_audit",
+  "contributor": "Alberto7131",
+  "display_name": "Alberto7131",
+  "orcid": "",
+  "affiliation": "",
+  "credit_roles": [
+    "Investigation",
+    "Data curation"
+  ],
+  "kind": "initial",
+  "verdict": "INCONCLUSIVE",
+  "metrics": {
+    "strict_hits": 1108,
+    "broad_hits": 1108,
+    "engine": "openalex"
+  },
+  "tool_versions": {
+    "conjecture_lab": "0.5.0"
+  },
+  "parameters": {
+    "strict_query": "RNases trinucleotides viruses nearly",
+    "broad_query": "RNases OR trinucleotides OR viruses"
+  },
+  "hardware_used": "",
+  "artifacts": [],
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #258 (Some algal RNA viruses may encode RNases that cut at trinucleotides their own genomes nearly lack). OpenAlex strict_query=\"RNases trinucleotides viruses nearly\" (strict_hits=1108) and broad_query=\"RNases OR trinucleotides OR viruses\" (broad_hits=1108). Manual screening: top hits are general RNase T2/H, trinucleotide repeat, and mRNA capping studies rather than algal RNA viruses encoding RNases that cleave depleted trinucleotides; refined verdict from REFUTE to INCONCLUSIVE. Representative OpenAlex hits from audit_conj_258_20261226_161803: W2990368503 (2019) \"TLR8 Is a Sensor of RNase T2 Degradation Products\" (Cell, doi:10.1016/j.cell.2019.11.001); W2096191230 (2009) \"Parallel target selection by trinucleotide threading\" (KTH Publication Database DiVA (KTH Royal Institute of Technology)); W3187913368 (2008) \"Cis-acting modifiers of trinucleotide repeat instability\" (Enlighten: Theses (The University of Glasgow), doi:10.5525/gla.thesis.82368); W4240093029 (2017) \"RNase H sequence preferences influence antisense oligonucleotide efficiency\" (Nucleic Acids Research, doi:10.1093/nar/gkx1073); W4416365627 (2025) \"Novel trinucleotide mRNA capping reagents: improved synthetic route and efficient cotranscriptional incorporation in mRNA\" (RNA, doi:10.1261/rna.080634.125).",
+  "disputes_contributor": "",
+  "dispute_accepted": false,
+  "license": "CC-BY-4.0",
+  "created_at": "2026-12-26T15:18:06+00:00"
+}
