@@ -21,10 +21,13 @@
   "tool_versions": {
     "conjecture_lab": "0.5.0"
   },
-  "parameters": {},
+  "parameters": {
+    "strict_query": "Amanita CRISPR hypovirus splicing",
+    "broad_query": "Amanita OR CRISPR OR hypovirus"
+  },
   "hardware_used": "",
   "artifacts": [],
-  "notes": "Auto-run gate G1 (WARN): [openalex] 严格检索命中 1 篇高度相关文献，需人工核查是否已被先发报道。",
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #138 (A group I intron may persist solely as RNA by reverse splicing into a hypovirus genome). OpenAlex strict_query=\"Amanita CRISPR hypovirus splicing\" (strict_hits=1) and broad_query=\"Amanita OR CRISPR OR hypovirus\" (broad_hits=1). Manual screening: the single hit (W4295564378, Trichoderma genomics review) does not address Amanita group I intron ORFan3 reverse-splicing into a hypovirus genome. Representative OpenAlex hits from audit_conj_138_20261226_161743: W4295564378 (2022) \"Trichoderma – genomes and genomics as treasure troves for research towards biology, biotechnology and agriculture\" (Frontiers in Fungal Biology, doi:10.3389/ffunb.2022.1002161).",
   "disputes_contributor": "",
   "dispute_accepted": false,
   "license": "CC-BY-4.0",
