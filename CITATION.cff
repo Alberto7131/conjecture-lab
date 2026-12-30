@@ -8,6 +8,9 @@ repository-code: "https://github.com/LBD-Literature-Based-Discovery/conjecture-l
 authors:
   - alias: "liubendou"
   - alias: "orbitnorth"
+  - family-names: "Chen"
+    given-names: "Junhao"
+    affiliation: "SIGS, Tsinghua University"
   - family-names: "Cui"
     given-names: "Xiao"
     affiliation: "University of Science and Technology of China (USTC)"

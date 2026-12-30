@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T03:46:50+00:00",
+  "updated_at": "2026-12-30T04:31:54+00:00",
   "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
   "consortium": "The LBD Conjecture-Lab Consortium",
   "stats": {
     "total_tasks": 1620,
-    "open": 1605,
-    "submitted": 15,
-    "verified": 0,
+    "open": 1602,
+    "submitted": 16,
+    "verified": 2,
     "disputed": 0,
-    "total_receipts": 15,
-    "total_contributors": 5,
-    "coauthors_count": 4,
-    "completion_pct": 0.0,
+    "total_receipts": 20,
+    "total_contributors": 6,
+    "coauthors_count": 5,
+    "completion_pct": 0.12,
     "by_type": {
       "T1_lit_audit": {
         "total": 270,
@@ -28,8 +28,8 @@
       },
       "T3_dnds_phylo": {
         "total": 270,
-        "verified": 0,
-        "submitted": 14,
+        "verified": 2,
+        "submitted": 15,
         "disputed": 0
       },
       "T4_boltz2_fold": {
@@ -76,7 +76,7 @@
       "META-04": {
         "total": 30,
         "verified": 0,
-        "submitted": 2,
+        "submitted": 3,
         "disputed": 0,
         "completion_pct": 0.0
       },
@@ -89,10 +89,10 @@
       },
       "META-06": {
         "total": 30,
-        "verified": 0,
-        "submitted": 1,
+        "verified": 1,
+        "submitted": 0,
         "disputed": 0,
-        "completion_pct": 0.0
+        "completion_pct": 3.3
       },
       "META-07": {
         "total": 18,
@@ -104,7 +104,7 @@
       "META-08": {
         "total": 30,
         "verified": 0,
-        "submitted": 1,
+        "submitted": 3,
         "disputed": 0,
         "completion_pct": 0.0
       },
@@ -117,10 +117,10 @@
       },
       "META-10": {
         "total": 30,
-        "verified": 0,
-        "submitted": 3,
+        "verified": 1,
+        "submitted": 2,
         "disputed": 0,
-        "completion_pct": 0.0
+        "completion_pct": 3.3
       },
       "META-11": {
         "total": 18,
@@ -192,6 +192,30 @@
       "conjecture_count": 8
     },
     {
+      "handle": "yisuanwang",
+      "display_name": "Junhao Chen",
+      "orcid": "",
+      "affiliation": "SIGS, Tsinghua University",
+      "points": 69.0,
+      "tier": "Tier 2 · Co-Author",
+      "tier_rank": 2,
+      "tasks_total": 5,
+      "initial_count": 3,
+      "replication_count": 2,
+      "dispute_won_count": 0,
+      "full_conjectures_completed": 0,
+      "credit_roles": [
+        "Formal analysis",
+        "Validation"
+      ],
+      "sections": [
+        "animals-and-humans",
+        "gene-editors",
+        "splicing"
+      ],
+      "conjecture_count": 5
+    },
+    {
       "handle": "2018cx",
       "display_name": "Xiao Cui",
       "orcid": "",
@@ -257,6 +281,46 @@
   ],
   "open_disputes": [],
   "recent_events": [
+    {
+      "created_at": "2026-12-30T03:52:15+00:00",
+      "task_id": "conj_187__T3_dnds_phylo",
+      "contributor": "yisuanwang",
+      "award_kind": "initial",
+      "verdict": "SUPPORT",
+      "points": 15.0
+    },
+    {
+      "created_at": "2026-12-30T03:52:15+00:00",
+      "task_id": "conj_202__T3_dnds_phylo",
+      "contributor": "yisuanwang",
+      "award_kind": "initial",
+      "verdict": "SUPPORT",
+      "points": 15.0
+    },
+    {
+      "created_at": "2026-12-30T03:52:14+00:00",
+      "task_id": "conj_172__T3_dnds_phylo",
+      "contributor": "yisuanwang",
+      "award_kind": "initial",
+      "verdict": "SUPPORT",
+      "points": 15.0
+    },
+    {
+      "created_at": "2026-12-30T03:49:52+00:00",
+      "task_id": "conj_252__T3_dnds_phylo",
+      "contributor": "yisuanwang",
+      "award_kind": "replication",
+      "verdict": "SUPPORT",
+      "points": 12.0
+    },
+    {
+      "created_at": "2026-12-30T03:49:52+00:00",
+      "task_id": "conj_284__T3_dnds_phylo",
+      "contributor": "yisuanwang",
+      "award_kind": "replication",
+      "verdict": "SUPPORT",
+      "points": 12.0
+    },
     {
       "created_at": "2026-12-23T01:34:42+00:00",
       "task_id": "conj_122__T3_dnds_phylo",
