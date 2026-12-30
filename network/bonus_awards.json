@@ -25,14 +25,18 @@
   },
   {
     "contributor": "AnasBedr",
-    "affiliation": "UTRGV",
+    "display_name": "Anas Bedraoui",
+    "orcid": "0000-0003-4069-5575",
+    "affiliation": "Human Genetics Department, College of Sciences, University of Texas Rio Grande Valley, Brownsville, TX, USA",
     "points": 25,
     "role": "Methodology",
     "reason": "PR #37: Separate catalog BioProject/BioSample metadata from G3 biological replication evidence (docs/G3_EVIDENCE_SCOPE.md)"
   },
   {
     "contributor": "AnasBedr",
-    "affiliation": "UTRGV",
+    "display_name": "Anas Bedraoui",
+    "orcid": "0000-0003-4069-5575",
+    "affiliation": "Human Genetics Department, College of Sciences, University of Texas Rio Grande Valley, Brownsville, TX, USA",
     "points": 25,
     "role": "Validation",
     "reason": "PR #37: Add evidence_scope verifier rules, legacy provenance warnings, and regression test suite (tests/test_g3_evidence_scope.py)"

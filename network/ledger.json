@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T03:22:50+00:00",
+  "updated_at": "2026-12-30T03:46:22+00:00",
   "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
   "consortium": "The LBD Conjecture-Lab Consortium",
   "stats": {
@@ -214,9 +214,9 @@
     },
     {
       "handle": "AnasBedr",
-      "display_name": "AnasBedr",
-      "orcid": "",
-      "affiliation": "UTRGV",
+      "display_name": "Anas Bedraoui",
+      "orcid": "0000-0003-4069-5575",
+      "affiliation": "Human Genetics Department, College of Sciences, University of Texas Rio Grande Valley, Brownsville, TX, USA",
       "points": 50.0,
       "tier": "Tier 2 · Co-Author",
       "tier_rank": 2,
