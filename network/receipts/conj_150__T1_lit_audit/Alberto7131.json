@@ -12,7 +12,7 @@
     "Data curation"
   ],
   "kind": "initial",
-  "verdict": "REFUTE",
+  "verdict": "INCONCLUSIVE",
   "metrics": {
     "strict_hits": 31,
     "broad_hits": 31,
@@ -21,10 +21,13 @@
   "tool_versions": {
     "conjecture_lab": "0.5.0"
   },
-  "parameters": {},
+  "parameters": {
+    "strict_query": "Samsoniella Invertebrates Group RNAs",
+    "broad_query": "Samsoniella OR Invertebrates OR Group"
+  },
   "hardware_used": "",
   "artifacts": [],
-  "notes": "Auto-run gate G1 (FAIL): [openalex] 严格检索命中 31 篇文献，建议缩小关键术语并排除已知结论重复。",
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #150 (Group I intron-like elements may splice themselves onto fungal and protist RNAs and spread via retrotransposons). OpenAlex strict_query=\"Samsoniella Invertebrates Group RNAs\" (strict_hits=31) and broad_query=\"Samsoniella OR Invertebrates OR Group\" (broad_hits=31). Manual screening: top hits are Samsoniella taxonomic/phylogenetic papers rather than Group I intron-like elements splicing onto fungal/protist RNAs; refined verdict from REFUTE to INCONCLUSIVE. Representative OpenAlex hits from audit_conj_150_20261226_161305: W4387300819 (2023) \"Phylogeny and species delimitations in the economically, medically, and ecologically important genus Samsoniella (Cordycipitaceae, Hypocreales)\" (MycoKeys, doi:10.3897/mycokeys.99.106474); W4391485543 (2024) \"Morphology and multigene phylogeny reveal three new species of Samsoniella (Cordycipitaceae, Hypocreales) from spiders in China\" (MycoKeys, doi:10.3897/mycokeys.101.111882); W4407023718 (2025) \"A new species of Samsoniella (Cordycipitaceae: Hypocreales) on the herald moth, Scoliopteryx libatrix (Erebidae: Noctuoidea), from caves in the British Isles\" (Fungal Systematics and Evolution, doi:10.3114/fuse.2025.15.09); W3080922316 (2020) \"Multigene phylogeny of the family Cordycipitaceae (Hypocreales): new taxa and the new systematic position of the Chinese cordycipitoid fungus Paecilomyces hepiali\" (Fungal Diversity, doi:10.1007/s13225-020-00457-3); W4409283725 (2025) \"Molecular phylogeny and morphology reveal four novel species in Cordycipitaceae in China\" (MycoKeys, doi:10.3897/mycokeys.116.147006).",
   "disputes_contributor": "",
   "dispute_accepted": false,
   "license": "CC-BY-4.0",
