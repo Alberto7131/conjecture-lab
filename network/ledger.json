@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T04:31:54+00:00",
+  "updated_at": "2026-12-30T06:48:01+00:00",
   "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
   "consortium": "The LBD Conjecture-Lab Consortium",
   "stats": {
     "total_tasks": 1620,
-    "open": 1602,
-    "submitted": 16,
+    "open": 1593,
+    "submitted": 25,
     "verified": 2,
     "disputed": 0,
-    "total_receipts": 20,
+    "total_receipts": 29,
     "total_contributors": 6,
-    "coauthors_count": 5,
+    "coauthors_count": 6,
     "completion_pct": 0.12,
     "by_type": {
       "T1_lit_audit": {
         "total": 270,
         "verified": 0,
-        "submitted": 1,
+        "submitted": 10,
         "disputed": 0
       },
       "T2_sra_contam": {
@@ -62,21 +62,21 @@
       "META-02": {
         "total": 30,
         "verified": 0,
-        "submitted": 1,
+        "submitted": 2,
         "disputed": 0,
         "completion_pct": 0.0
       },
       "META-03": {
         "total": 30,
         "verified": 0,
-        "submitted": 2,
+        "submitted": 3,
         "disputed": 0,
         "completion_pct": 0.0
       },
       "META-04": {
         "total": 30,
         "verified": 0,
-        "submitted": 3,
+        "submitted": 5,
         "disputed": 0,
         "completion_pct": 0.0
       },
@@ -90,7 +90,7 @@
       "META-06": {
         "total": 30,
         "verified": 1,
-        "submitted": 0,
+        "submitted": 1,
         "disputed": 0,
         "completion_pct": 3.3
       },
@@ -104,7 +104,7 @@
       "META-08": {
         "total": 30,
         "verified": 0,
-        "submitted": 3,
+        "submitted": 4,
         "disputed": 0,
         "completion_pct": 0.0
       },
@@ -118,14 +118,14 @@
       "META-10": {
         "total": 30,
         "verified": 1,
-        "submitted": 2,
+        "submitted": 4,
         "disputed": 0,
         "completion_pct": 3.3
       },
       "META-11": {
         "total": 18,
         "verified": 0,
-        "submitted": 2,
+        "submitted": 3,
         "disputed": 0,
         "completion_pct": 0.0
       },
@@ -237,6 +237,32 @@
       "conjecture_count": 0
     },
     {
+      "handle": "Alberto7131",
+      "display_name": "Alberto7131",
+      "orcid": "",
+      "affiliation": "",
+      "points": 50.0,
+      "tier": "Tier 2 · Co-Author",
+      "tier_rank": 2,
+      "tasks_total": 10,
+      "initial_count": 10,
+      "replication_count": 0,
+      "dispute_won_count": 0,
+      "full_conjectures_completed": 0,
+      "credit_roles": [
+        "Data curation",
+        "Investigation"
+      ],
+      "sections": [
+        "animals-and-humans",
+        "cellular-complexity",
+        "genome-rearrangement",
+        "mobile-dna",
+        "splicing"
+      ],
+      "conjecture_count": 10
+    },
+    {
       "handle": "AnasBedr",
       "display_name": "Anas Bedraoui",
       "orcid": "0000-0003-4069-5575",
@@ -255,28 +281,6 @@
       ],
       "sections": [],
       "conjecture_count": 0
-    },
-    {
-      "handle": "Alberto7131",
-      "display_name": "Alberto7131",
-      "orcid": "",
-      "affiliation": "",
-      "points": 5.0,
-      "tier": "Tier 1 · Contributor",
-      "tier_rank": 1,
-      "tasks_total": 1,
-      "initial_count": 1,
-      "replication_count": 0,
-      "dispute_won_count": 0,
-      "full_conjectures_completed": 0,
-      "credit_roles": [
-        "Data curation",
-        "Investigation"
-      ],
-      "sections": [
-        "genome-rearrangement"
-      ],
-      "conjecture_count": 1
     }
   ],
   "open_disputes": [],
@@ -320,6 +324,78 @@
       "award_kind": "replication",
       "verdict": "SUPPORT",
       "points": 12.0
+    },
+    {
+      "created_at": "2026-12-26T15:18:48+00:00",
+      "task_id": "conj_252__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "INCONCLUSIVE",
+      "points": 5.0
+    },
+    {
+      "created_at": "2026-12-26T15:18:38+00:00",
+      "task_id": "conj_219__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "INCONCLUSIVE",
+      "points": 5.0
+    },
+    {
+      "created_at": "2026-12-26T15:18:27+00:00",
+      "task_id": "conj_14__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "SUPPORT",
+      "points": 5.0
+    },
+    {
+      "created_at": "2026-12-26T15:18:16+00:00",
+      "task_id": "conj_300__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "INCONCLUSIVE",
+      "points": 5.0
+    },
+    {
+      "created_at": "2026-12-26T15:18:06+00:00",
+      "task_id": "conj_258__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "INCONCLUSIVE",
+      "points": 5.0
+    },
+    {
+      "created_at": "2026-12-26T15:17:55+00:00",
+      "task_id": "conj_257__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "INCONCLUSIVE",
+      "points": 5.0
+    },
+    {
+      "created_at": "2026-12-26T15:17:44+00:00",
+      "task_id": "conj_138__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "INCONCLUSIVE",
+      "points": 5.0
+    },
+    {
+      "created_at": "2026-12-26T15:17:35+00:00",
+      "task_id": "conj_68__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "INCONCLUSIVE",
+      "points": 5.0
+    },
+    {
+      "created_at": "2026-12-26T15:13:07+00:00",
+      "task_id": "conj_150__T1_lit_audit",
+      "contributor": "Alberto7131",
+      "award_kind": "initial",
+      "verdict": "INCONCLUSIVE",
+      "points": 5.0
     },
     {
       "created_at": "2026-12-23T01:34:42+00:00",
