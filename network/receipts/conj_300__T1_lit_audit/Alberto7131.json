@@ -12,7 +12,7 @@
     "Data curation"
   ],
   "kind": "initial",
-  "verdict": "REFUTE",
+  "verdict": "INCONCLUSIVE",
   "metrics": {
     "strict_hits": 3013,
     "broad_hits": 3013,
@@ -21,10 +21,13 @@
   "tool_versions": {
     "conjecture_lab": "0.5.0"
   },
-  "parameters": {},
+  "parameters": {
+    "strict_query": "Retroelements Germline LINE-1 retrotransposon",
+    "broad_query": "Retroelements OR Germline OR LINE-1"
+  },
   "hardware_used": "",
   "artifacts": [],
-  "notes": "Auto-run gate G1 (FAIL): [openalex] 严格检索命中 3013 篇文献，建议缩小关键术语并排除已知结论重复。",
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #300 (The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and guinea pigs). OpenAlex strict_query=\"Retroelements Germline LINE-1 retrotransposon\" (strict_hits=3013) and broad_query=\"Retroelements OR Germline OR LINE-1\" (broad_hits=3013). Manual screening: top hits are general LINE-1 inhibitor, DUX4, and Drosophila piRNA silencing papers rather than LINE-1 copying egg piRNAs into primate/guinea pig genomes; refined verdict from REFUTE to INCONCLUSIVE. Representative OpenAlex hits from audit_conj_300_20261226_161814: W2947397308 (2019) \"Synthesis and Characterization of Specific Reverse Transcriptase Inhibitors for Mammalian LINE-1 Retrotransposons\" (Cell chemical biology, doi:10.1016/j.chembiol.2019.04.010); W2081357269 (2011) \"DUX4 Activates Germline Genes, Retroelements, and Immune Mediators: Implications for Facioscapulohumeral Dystrophy\" (Developmental Cell, doi:10.1016/j.devcel.2011.11.013); W2142754990 (2007) \"Repeat-associated siRNAs cause chromatin silencing of retrotransposons in the Drosophila melanogaster germline\" (Nucleic Acids Research, doi:10.1093/nar/gkm576); W2003663539 (2009) \"piRNAs mediate posttranscriptional retroelement silencing and localization to pi-bodies in the Drosophila germline\" (The Journal of Cell Biology, doi:10.1083/jcb.200904063); W2516620605 (2016) \"Restricting retrotransposons: a review\" (Mobile DNA, doi:10.1186/s13100-016-0070-z).",
   "disputes_contributor": "",
   "dispute_accepted": false,
   "license": "CC-BY-4.0",
