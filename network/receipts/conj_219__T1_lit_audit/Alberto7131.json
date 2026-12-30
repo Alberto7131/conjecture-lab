@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "task_id": "conj_219__T1_lit_audit",
+  "conjecture_id": "219",
+  "task_type": "T1_lit_audit",
+  "contributor": "Alberto7131",
+  "display_name": "Alberto7131",
+  "orcid": "",
+  "affiliation": "",
+  "credit_roles": [
+    "Investigation",
+    "Data curation"
+  ],
+  "kind": "initial",
+  "verdict": "INCONCLUSIVE",
+  "metrics": {
+    "strict_hits": 112,
+    "broad_hits": 112,
+    "engine": "openalex"
+  },
+  "tool_versions": {
+    "conjecture_lab": "0.5.0"
+  },
+  "parameters": {
+    "strict_query": "Prochlorococcus Synechocystis methyltransferase nitrogen-fixing",
+    "broad_query": "Prochlorococcus OR Synechocystis OR methyltransferase"
+  },
+  "hardware_used": "",
+  "artifacts": [],
+  "notes": "Auto-run gate G1 (verdict=INCONCLUSIVE) for Conjecture #219 (The nitroplast, a nitrogen-fixing organelle, may import an algal methyltransferase to modify its ribosomal RNA). OpenAlex strict_query=\"Prochlorococcus Synechocystis methyltransferase nitrogen-fixing\" (strict_hits=112) and broad_query=\"Prochlorococcus OR Synechocystis OR methyltransferase\" (broad_hits=112). Manual screening: top hits are general Prochlorococcus/Synechocystis transcriptome and physiology studies rather than nitroplast import of an algal RlmH methyltransferase; refined verdict from REFUTE to INCONCLUSIVE. Representative OpenAlex hits from audit_conj_219_20261226_161836: W2058617712 (2009) \"Choreography of the Transcriptome, Photophysiology, and Cell Cycle of a Minimal Photoautotroph, Prochlorococcus\" (PLoS ONE, doi:10.1371/journal.pone.0005135); W2128714743 (2014) \"Comparative Analysis of the Primary Transcriptome of Synechocystis sp. PCC 6803\" (DNA Research, doi:10.1093/dnares/dsu018); W1521813060 (2014) \"Investigations into Synechocystis Chlorophyll Synthase\" (White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)); W2106109280 (2013) \"Effects of the different nitrogen, phosphorus and carbon source on the growth and glycogen reserves in Synechocystis and Anabaena\" (African Journal of Microbiology Research, doi:10.5897/ajmr2013.5787); W1560041193 (2008) \"Structure and dynamics of genome-wide diversity in Prochlorococcus\" (DSpace@MIT (Massachusetts Institute of Technology)).",
+  "disputes_contributor": "",
+  "dispute_accepted": false,
+  "license": "CC-BY-4.0",
+  "created_at": "2026-12-26T15:18:38+00:00"
+}
